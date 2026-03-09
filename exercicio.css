@@ -1,0 +1,20 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.cabeca{
+    color: white;
+    background-color: #168aad;
+    text-align: center;
+    margin: 5px;
+    padding: 3%;
+}
+.caixa{
+    background-color: white;
+    display: flex;
+}
+.caixa div{
+    margin: 5px;
+    padding: 10px;
+    background-color: #76c893;
+    text-align: left;
+}
